@@ -1,0 +1,29 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: rgb(236, 236, 65);
+}
+
+.parent {
+    background-color: blue;
+    padding: 40px; 
+    margin: 20px 35px;
+}
+
+.child {
+    background-color: lightskyblue;
+    height: 250px;
+    padding: 2px 5px;
+}
+
+button {
+    border-radius: 6px; 
+    margin-top: 10px;
+}
+
+button:hover {
+    cursor: pointer; 
+}
